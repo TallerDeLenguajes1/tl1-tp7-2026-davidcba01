@@ -10,8 +10,7 @@
             "request": "launch",
             "preLaunchTask": "build",
             // Si ha cambiado las plataformas de destino, asegúrese de actualizar la ruta de acceso del programa.
-            // "program": "${workspaceFolder}/Calculadora/bin/Debug/net8.0/Calculadora.dll",
-            "program": "${workspaceFolder}/SisPersonal/bin/Debug/net8.0/SisPersonal.dll",
+            "program": "${workspaceFolder}/Calculadora/bin/Debug/net8.0/Calculadora.dll",
             "args": [],
             "cwd": "${workspaceFolder}/Calculadora",
             // Para obtener más información sobre el campo \"consola\", consulte https://aka.ms/VSCode-CS-LaunchJson-Console
